@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Leilões TDSat</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Leilões TDSat</h1>
+    </header>
+
+    <main>
+        <div class="acoes-topo">
+            <a href="cadastro.html" class="btn-novo">Cadastrar Novo Produto</a>
+        </div>
+
+        <table id="tabelaProdutos">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nome</th>
+                    <th>Valor</th>
+                    <th>Status</th>
+                    <th>Ação</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Monitor Gamer</td>
+                    <td>R$ 1.200</td>
+                    <td class="status">À Venda</td>
+                    <td><button class="btn-vender" onclick="venderProduto(this)">Vender</button></td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Teclado</td>
+                    <td>R$ 100</td>
+                    <td class="status">À Venda</td>
+                    <td><button class="btn-vender" onclick="venderProduto(this)">Vender</button></td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Mouse</td>
+                    <td>R$ 110</td>
+                    <td class="status">À Venda</td>
+                    <td><button class="btn-vender" onclick="venderProduto(this)">Vender</button></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrar Produto - TDSat</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Sistema de Leilões TDSat</h1>
+    </header>
+
+    <main class="container-central">
+        <div class="box-cadastro">
+            <h2>Cadastrar Produto</h2>
+            
+            <form id="formCadastro" onsubmit="validarCadastro(event)">
+                <div class="grupo-input">
+                    <label for="nomeProduto">Nome do Produto:</label>
+                    <input type="text" id="nomeProduto" placeholder="Ex: Teclado Mecânico">
+                </div>
+                
+                <div class="grupo-input">
+                    <label for="valorProduto">Valor Inicial (R$):</label>
+                    <input type="number" id="valorProduto" placeholder="Ex: 150">
+                </div>
+                
+                <div class="botoes-acao">
+                    <a href="index.html" class="btn-voltar">Voltar</a>
+                    <button type="submit" class="btn-salvar">Salvar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
